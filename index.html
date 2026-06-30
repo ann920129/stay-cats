@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#47675b" />
+  <meta name="description" content="暮貓旅宿 — 貓咪住宿、照護紀錄與即時聯絡" />
+  <link rel="manifest" href="manifest.webmanifest" />
+  <link rel="icon" href="assets/icon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="styles.css" />
+  <title>暮貓旅宿｜照護日誌</title>
+</head>
+<body>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <a class="brand" href="#dashboard" aria-label="暮貓旅宿首頁">
+        <span class="brand-mark">暮</span>
+        <span><strong>暮貓旅宿</strong><small>安心照護日誌</small></span>
+      </a>
+      <nav id="sideNav" class="side-nav" aria-label="主要選單"></nav>
+      <div class="sidebar-foot">
+        <div class="tiny-avatar">林</div>
+        <div><strong id="sideUserName">林小夏</strong><small id="sideRole">飼主帳號</small></div>
+      </div>
+    </aside>
+
+    <main class="main">
+      <header class="topbar">
+        <div>
+          <p class="eyebrow" id="pageEyebrow">MONDAY · 30 JUN</p>
+          <h1 id="pageTitle">早安，小夏</h1>
+        </div>
+        <div class="top-actions">
+          <label class="role-switch" title="切換展示角色">
+            <span id="roleLabel">我是飼主</span>
+            <select id="roleSelect" aria-label="切換角色">
+              <option value="customer">飼主</option>
+              <option value="caregiver">保母</option>
+            </select>
+          </label>
+          <button class="icon-btn" id="notifyBtn" aria-label="通知">●</button>
+        </div>
+      </header>
+      <section id="app" class="page" aria-live="polite"></section>
+    </main>
+
+    <nav id="mobileNav" class="mobile-nav" aria-label="手機選單"></nav>
+  </div>
+  <script src="app.js" defer></script>
+</body>
+</html>
